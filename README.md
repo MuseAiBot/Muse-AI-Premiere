@@ -1,5 +1,7 @@
 # Muse AI Premiere
 
+![Muse-AI-Premiere](assets/hero.svg)
+
 AI-assisted Adobe Premiere-style shell. Upload a video, one click, and the
 YouTube Workflow 1 / Workflow 2 pipeline runs in the background, done by Muse.
 
