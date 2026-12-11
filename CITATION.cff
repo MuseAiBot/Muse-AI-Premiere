@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Muse-AI-Premiere, please cite it as below."
+type: software
+title: Muse-AI-Premiere
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Premiere — AI-assisted Adobe Premiere-style shell. Upload a video, one click runs the YouTube Workflow 1/2 pipeline in the background. v1 preview: front-end shell only."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Muse-AI-Premiere"
+url: "https://museaibot.github.io/Muse-AI-Premiere/"
+license: MIT
+keywords:
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes
+  - museaimeta
+  - museaimodel
