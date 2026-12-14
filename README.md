@@ -51,3 +51,6 @@ Nothing is edited, uploaded, or delivered by this preview.
 
 If a silent video ships again, the workflow was not used.
 <!-- YOUFLOW1-CURRENT-END -->
+
+## Leo and Spider-Man memes (Git-FED Dec 14, 2026)
+Leo and Spider-Man memes are allowed WITH NO SOUND, NO FADE, hard in and out, his voice keeps going underneath. Silent meme only, never meme audio, never fading a meme in or out. Appropriate timing, joke already there.
